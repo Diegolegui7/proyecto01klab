@@ -145,10 +145,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* ticker */
 .tick{background:var(--red);color:#fff;overflow:hidden;padding:14px 0;border-block:2px solid #000}
-.tick div{display:flex;width:max-content;animation:tk 30s linear infinite}
+.tick div{display:flex;width:max-content}.tick p{display:flex;margin:0;flex:none;animation:tk 30s linear infinite;will-change:transform;-webkit-backface-visibility:hidden;backface-visibility:hidden}
 .tick span{font-family:var(--disp);text-transform:uppercase;font-size:clamp(22px,3vw,36px);font-weight:600;padding-right:28px;white-space:nowrap}
 .tick span i{font-style:normal;color:#120c02;padding-left:28px}
-@keyframes tk{to{transform:translateX(-50%)}}
+@keyframes tk{from{transform:translate3d(0,0,0)}to{transform:translate3d(-100%,0,0)}}
 
 /* sections */
 .band{padding:clamp(64px,9vw,120px) var(--pad)}
@@ -245,7 +245,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 footer{padding:26px var(--pad);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
 footer .brand{font-size:17px;color:var(--ink)}footer .brand img{width:32px;height:32px}
 
-@media(prefers-reduced-motion:reduce){.tick div,.rec i,.bt img{animation:none}.ch,.co{transition:none}.mon .scr img.in,.pv .scr img.in{animation:none}}
+@media(prefers-reduced-motion:reduce){.tick p,.rec i,.bt img{animation:none}.ch,.co{transition:none}.mon .scr img.in,.pv .scr img.in{animation:none}}
 </style>
 </head>
 <body>
@@ -328,7 +328,7 @@ footer .brand{font-size:17px;color:var(--ink)}footer .brand img{width:32px;heigh
  </div>
 </section>
 
-<div class="tick" aria-hidden="true"><div id="tick"></div></div>
+<div class="tick" aria-hidden="true"><div id="tick"><p><span>Shawarma<i>✦</i></span><span>Falafel<i>✦</i></span><span>Hummus<i>✦</i></span><span>Baklawa<i>✦</i></span><span>Konafa<i>✦</i></span><span>Fatay<i>✦</i></span><span>Café árabe<i>✦</i></span><span>Shisha<i>✦</i></span></p><p><span>Shawarma<i>✦</i></span><span>Falafel<i>✦</i></span><span>Hummus<i>✦</i></span><span>Baklawa<i>✦</i></span><span>Konafa<i>✦</i></span><span>Fatay<i>✦</i></span><span>Café árabe<i>✦</i></span><span>Shisha<i>✦</i></span></p></div></div>
 
 <section class="band build" id="arma">
  <div class="wrap">
@@ -506,7 +506,7 @@ function specsLoop(){
 
 /* ---------- ticker ---------- */
 const TK=['Shawarma','Falafel','Hummus','Baklawa','Konafa','Fatay','Café árabe','Shisha'];
-const tkh=TK.map(t=>`<span>${t}<i>✦</i></span>`).join('');$('#tick').innerHTML=tkh+tkh;
+
 
 /* ---------- builder ---------- */
 const PROT=[
