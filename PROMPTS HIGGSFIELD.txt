@@ -1,0 +1,82 @@
+PROMPTS HIGGSFIELD — KUZA LA MUZA (video del shawarma, 4 clips)
+================================================================
+
+>>> PROMPT V2 (USAR ESTE) — con los 2 videos de referencia de TikTok adjuntos
+----------------------------------------------------------------
+CONTEXT: My previous generation looked obviously AI-made and I need to fix it. Problems were:
+- The spit looked like stacked burger patties with orange cheese layers, not real doner meat.
+- The knife cut a thick slab and the inside was smooth pink raw meat, like roast beef.
+- Ingredients floated in a perfect circle, everything too clean, symmetrical and plastic.
+- Fake-looking hands and bread, and the clip cut between several different shots.
+
+The 2 attached videos are my REFERENCE for realism. Match them closely:
+- Reference 1: the real meat texture — thin, irregular, overlapping slices of marinated chicken pressed together, charred dark grill marks, crispy burnt edges, glistening fat, and a long knife held at an angle shaving thin strips that fall naturally onto a tray.
+- Reference 2: the full conical spit shape, the horizontal knife slicing the outer cooked layer, the shavings piling up below, and the dense hot steam rising.
+Do NOT copy the TikTok logos, watermarks, usernames or end screens.
+
+WHAT I NEED: A single continuous shot, no cuts. A real vertical shawarma spit (chicken and beef doner) slowly rotating in front of a glowing orange gas burner wall. A long stainless steel knife shaves paper-thin, crispy, browned strips ONLY from the outer surface; the strips curl and fall onto a steel tray that is already piled with shavings; hot steam and light smoke rise. The meat is fully cooked, never pink or raw.
+
+STYLE: hyper-realistic documentary food footage, shot on ARRI Alexa with a 100mm macro lens, warm amber and orange light from the burners on one side, deep black background, shallow depth of field, natural imperfections, grease splatter, subtle film grain, slow motion.
+
+AVOID: CGI or 3D render look, plastic textures, perfect symmetry, burger patties, cheese layers, raw pink meat, floating ingredients, visible faces, text, logos, watermarks.
+
+FORMAT: 16:9 horizontal, 1080p, 5–8 seconds, subject centered with empty dark space around it.
+
+================================================================
+(versión anterior, abajo)
+
+CONFIGURACIÓN PARA TODOS LOS CLIPS
+- Formato 16:9 horizontal, 1080p, 5 segundos (máximo 8).
+- Cámara fija o push-in muy lento. Sin cortes, sin cambios de plano.
+- Sin texto, sin logos, sin personas de cara (como mucho, manos con guante negro).
+- Siempre el mismo trompo, la misma luz y el mismo fondo, para que los 4 clips se vean como uno solo.
+
+CONSEJO PARA QUE SALGAN IGUALES
+Primero generá UNA IMAGEN de referencia con el prompt "IMAGEN BASE".
+Después hacé cada clip en modo imagen → video (image-to-video) partiendo de esa imagen.
+Así el trompo, la luz y el fondo quedan iguales en las 4 etapas.
+
+----------------------------------------------------------------
+TEXTO PARA ACOMPAÑAR EL VIDEO DE REFERENCIA (la hamburguesa)
+----------------------------------------------------------------
+The attached video is a STYLE REFERENCE ONLY. Do not copy the burger, the website, the text overlays or the laptop.
+Take from it: the cinematic hyper-realistic food look, the deep black background, the dramatic warm amber and orange lighting, the slow-motion macro shots, the smoke and heat haze, the floating ingredients, and the step-by-step "cooking process" feeling where each shot is one stage of preparation.
+Apply that same style to a SHAWARMA instead of a burger: a vertical shawarma spit of marinated beef and chicken in front of a glowing gas burner wall, being built, roasted while it rotates, sliced with a long knife, and finally assembled in Arabic pita bread with garlic sauce, tomato, pink pickled turnips, parsley, fries and tahini.
+Output: 16:9 horizontal, 1080p, 5–8 seconds, static or very slow camera, no text, no logos, no people's faces, pure black background so it blends into a dark website.
+
+----------------------------------------------------------------
+IMAGEN BASE (text-to-image)
+----------------------------------------------------------------
+Cinematic product shot of a vertical shawarma spit (doner trompo) of marinated beef and chicken layers, glossy caramelized edges, standing on a steel drip tray, a vertical gas burner wall glowing orange on the right side, pure black background, dramatic warm amber rim light from the right, subtle smoke, shallow depth of field, ultra realistic food photography, high-end commercial look, centered composition, empty space on the left third of the frame, 16:9
+
+----------------------------------------------------------------
+CLIP 1 — EL TROMPO (se arma)
+----------------------------------------------------------------
+Ultra realistic cinematic food commercial. On a pure black background, raw marinated beef and chicken slices with red paprika and spices drop in slow motion one by one and stack onto a vertical steel skewer, forming a shawarma cone layer by layer. Soft warm top light, tiny drops of marinade in the air, macro detail, static camera, slow motion, 16:9, no text.
+
+----------------------------------------------------------------
+CLIP 2 — EL FUEGO (se dora girando)
+----------------------------------------------------------------
+Ultra realistic cinematic shot of a large shawarma spit slowly rotating in front of a vertical wall of glowing orange gas burners. The meat surface browns and caramelizes, fat drips and sizzles down the layers, heat haze and light smoke rising, intense orange glow on the right side of the meat, deep black background, slow push-in, slow motion, 16:9, no text.
+
+----------------------------------------------------------------
+CLIP 3 — EL CORTE
+----------------------------------------------------------------
+Ultra realistic macro slow-motion shot: a long stainless steel shawarma knife held by a hand in a black glove shaves thin crispy caramelized slices from the outer layer of a rotating shawarma spit, the slices curl and fall in slow motion into a steel tray, sparks of fat and light steam, warm orange burner glow on the side, black background, static camera, 16:9, no text.
+
+----------------------------------------------------------------
+CLIP 4 — EL ARMADO
+----------------------------------------------------------------
+Ultra realistic cinematic overhead-angle shot on a black matte surface: a toasted Arabic pita bread, then in slow motion fall on it white garlic sauce, freshly shaved shawarma meat, tomato slices, bright pink pickled turnips, chopped parsley and golden french fries, a thin drizzle of tahini on top, then the pita rolls into a tight wrap in foil paper, warm amber key light, steam rising, black background, 16:9, no text.
+
+----------------------------------------------------------------
+OPCIONAL — LOOP PARA EL INICIO
+----------------------------------------------------------------
+Seamless loop, ultra realistic: a fully cooked shawarma spit rotating slowly in front of glowing orange burners, glistening caramelized surface, light smoke, black background, dramatic amber rim light, static camera, 16:9, no text.
+
+----------------------------------------------------------------
+QUÉ HACER CON LOS CLIPS
+----------------------------------------------------------------
+Bajalos en MP4 con estos nombres y pasámelos:
+  01-trompo.mp4   02-fuego.mp4   03-corte.mp4   04-armado.mp4
+Yo los optimizo para que el video avance y retroceda con el scroll, sin trabarse.
